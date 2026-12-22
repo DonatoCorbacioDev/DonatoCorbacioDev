@@ -44,7 +44,7 @@ On every change to `main`, GitHub Actions runs these checks on BCM:
 
 - [store-sales-project](https://github.com/DonatoCorbacioDev/store-sales-project): retail sales forecasting, from raw data to an API
 - [n8n-business-automation](https://github.com/DonatoCorbacioDev/n8n-business-automation): business automation with n8n and Google Gemini, including a RAG chatbot that answers from PDFs, built during the AI & Business Automation course
-- [donatocorbacio-portfolio](https://github.com/DonatoCorbacioDev/donatocorbacio-portfolio): my website, in four languages
+- [donatocorbacio-portfolio](https://github.com/DonatoCorbacioDev/donatocorbacio-portfolio): my website, in five languages
 
 ## Background
 
